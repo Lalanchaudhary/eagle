@@ -1,444 +1,432 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="EAGLE Studio — Professional Photography, Videography, and Creative Studio Services. Book your session directly on WhatsApp." />
-  <title>EAGLE Studio | Photography, Videography & Creative Production</title>
-  <style>
-    :root {
-      --bg: #0f0f12;
-      --surface: #18181d;
-      --surface-light: #22222a;
-      --gold: #d4af37;
-      --gold-hover: #e6c555;
-      --text: #f5f5f7;
-      --muted: #a1a1aa;
-      --whatsapp: #25d366;
-      --whatsapp-hover: #1ebe5d;
-      --border: #2e2e38;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EAGLE TOYS | 12% OFF</title>
+
+<meta name="description" content="Welcome to EAGLE TOYS. Book your first session and get 12% OFF.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #050505;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+:root {
+    --red: #e50920;
+    --gold: #e6bd78;
+    --black: #050505;
+    --white: #ffffff;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080808;
+    border-bottom: 1px solid #222;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--red);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-btn {
+    text-decoration: none;
+    background: var(--red);
+    color: white;
+    padding: 13px 23px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.nav-btn:hover {
+    background: var(--gold);
+    color: black;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    padding: 80px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    background:
+    radial-gradient(ellipse at center, #271014 0%, #10090b 48%, #050505 100%);
+}
+
+/* Subtle patterns */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    border: 1px solid rgba(229,9,32,.13);
+    border-radius: 50%;
+    box-shadow:
+    0 0 80px rgba(229,9,32,.12),
+    inset 0 0 80px rgba(229,9,32,.08);
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: .12;
+    pointer-events: none;
+
+    background-image: radial-gradient(#e6bd78 1px, transparent 1px);
+    background-size: 35px 35px;
+
+    mask-image: linear-gradient(to bottom, transparent, black, transparent);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    animation: fadeUp 1.2s ease;
+}
+
+/* TOYS TEXT */
+
+.toys-tag {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 7px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(75px, 14vw, 155px);
+    font-weight: 900;
+    letter-spacing: 10px;
+    line-height: 1;
+
+    background: linear-gradient(
+        180deg,
+        #ffffff 10%,
+        #d7d7d7 45%,
+        #8c8c8c 100%
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(0 8px 20px rgba(229,9,32,.2));
+}
+
+.toys-name {
+    font-size: 15px;
+    color: var(--gold);
+    letter-spacing: 12px;
+    font-weight: 700;
+    margin-top: 18px;
+    margin-left: 10px;
+}
+
+/* DIVIDER */
+
+.divider {
+    width: 150px;
+    height: 2px;
+    margin: 30px auto;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--red),
+        var(--gold),
+        transparent
+    );
+}
+
+/* DISCOUNT */
+
+.hero h2 {
+    font-size: clamp(65px, 11vw, 115px);
+    font-weight: 900;
+    line-height: 1;
+    color: var(--red);
+    text-shadow: 0 0 35px rgba(229,9,32,.3);
+    margin-top: 15px;
+}
+
+.hero h2 span {
+    color: var(--gold);
+}
+
+.offer-text {
+    font-size: 13px;
+    letter-spacing: 5px;
+    font-weight: 700;
+    color: #ddd;
+    margin-top: 20px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+
+    margin-top: 40px;
+    padding: 17px 45px;
+
+    background: linear-gradient(135deg,#25d366,#078d42);
+    color: white;
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    border: 1px solid #8cffb1;
+    border-radius: 50px;
+
+    box-shadow: 0 0 30px rgba(37,211,102,.25);
+    transition: .35s;
+}
+
+.whatsapp-btn:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 0 45px rgba(37,211,102,.5);
+}
+
+.whatsapp-btn svg {
+    width: 23px;
+    height: 23px;
+    fill: white;
+}
+
+/* BOTTOM TEXT */
+
+.bottom-text {
+    margin-top: 35px;
+    font-size: 10px;
+    color: #888;
+    letter-spacing: 3px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #080808;
+    padding: 30px 20px;
+    text-align: center;
+    border-top: 1px solid #222;
+}
+
+.footer-logo {
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.footer-logo span {
+    color: var(--red);
+}
+
+.footer p {
+    color: #777;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+/* FLOATING WHATSAPP */
+
+.float-whatsapp {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 100;
+
+    background: #25d366;
+    color: white;
+
+    padding: 15px 22px;
+    border-radius: 50px;
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+
+    box-shadow: 0 5px 25px rgba(37,211,102,.3);
+    transition: .3s;
+}
+
+.float-whatsapp:hover {
+    transform: scale(1.08);
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px) {
+
+    .navbar {
+        height: 70px;
+        padding: 0 5%;
     }
 
-    html {
-      scroll-behavior: smooth;
+    .logo {
+        font-size: 20px;
     }
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
+    .nav-links {
+        display: none;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
+    .nav-btn {
+        padding: 11px 15px;
+        font-size: 10px;
     }
 
-    /* Header */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(15, 15, 18, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-container {
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 1rem 1.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-    }
-
-    .brand {
-      font-size: 1.4rem;
-      font-weight: 700;
-      letter-spacing: 2px;
-      color: var(--gold);
-    }
-
-    .brand span {
-      color: var(--text);
-      font-weight: 300;
-    }
-
-    nav {
-      display: flex;
-      gap: 1.5rem;
-      font-size: 0.95rem;
-      color: var(--muted);
-    }
-
-    nav a:hover {
-      color: var(--text);
-    }
-
-    .btn-wa-sm {
-      background: var(--whatsapp);
-      color: #0b1f12;
-      font-weight: 700;
-      padding: 0.55rem 1.1rem;
-      border-radius: 50px;
-      font-size: 0.9rem;
-      transition: background 0.2s, transform 0.2s;
-      white-space: nowrap;
-    }
-
-    .btn-wa-sm:hover {
-      background: var(--whatsapp-hover);
-      transform: translateY(-1px);
-    }
-
-    /* Hero */
     .hero {
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 5.5rem 1.5rem 4.5rem;
-      text-align: center;
+        min-height: 600px;
+        padding: 60px 15px;
     }
 
-    .badge {
-      display: inline-block;
-      background: var(--surface-light);
-      color: var(--gold);
-      border: 1px solid var(--border);
-      padding: 0.35rem 1rem;
-      border-radius: 50px;
-      font-size: 0.85rem;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 1.5rem;
+    .hero::before {
+        width: 300px;
+        height: 300px;
     }
 
     .hero h1 {
-      font-size: clamp(2.2rem, 5vw, 3.8rem);
-      line-height: 1.15;
-      margin-bottom: 1.25rem;
-      font-weight: 700;
+        letter-spacing: 5px;
     }
 
-    .hero h1 span {
-      color: var(--gold);
+    .toys-tag {
+        font-size: 10px;
+        letter-spacing: 4px;
     }
 
-    .hero p {
-      max-width: 660px;
-      margin: 0 auto 2.25rem;
-      color: var(--muted);
-      font-size: 1.1rem;
+    .toys-name {
+        font-size: 12px;
+        letter-spacing: 8px;
     }
 
-    .cta-group {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 1rem;
+    .offer-text {
+        font-size: 10px;
+        letter-spacing: 3px;
     }
 
-    .btn-whatsapp {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.65rem;
-      background: var(--whatsapp);
-      color: #0b1f12;
-      font-weight: 700;
-      padding: 0.95rem 1.9rem;
-      border-radius: 50px;
-      font-size: 1.05rem;
-      transition: background 0.2s, transform 0.2s;
+    .whatsapp-btn {
+        padding: 15px 30px;
+        font-size: 13px;
     }
 
-    .btn-whatsapp:hover {
-      background: var(--whatsapp-hover);
-      transform: translateY(-2px);
+    .bottom-text {
+        font-size: 9px;
+        letter-spacing: 2px;
     }
 
-    .btn-outline {
-      display: inline-flex;
-      align-items: center;
-      padding: 0.95rem 1.9rem;
-      border-radius: 50px;
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-weight: 600;
-      transition: border-color 0.2s, background 0.2s;
+    .float-whatsapp {
+        right: 15px;
+        bottom: 15px;
+        padding: 13px 17px;
+        font-size: 11px;
+    }
+}
+
+@media(max-width:380px) {
+    .hero h1 {
+        font-size: 65px;
     }
 
-    .btn-outline:hover {
-      border-color: var(--gold);
-      background: var(--surface);
+    .hero h2 {
+        font-size: 60px;
     }
+}
 
-    /* Sections */
-    section {
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 4rem 1.5rem;
-    }
-
-    .section-title {
-      text-align: center;
-      margin-bottom: 2.75rem;
-    }
-
-    .section-title h2 {
-      font-size: 2rem;
-      margin-bottom: 0.5rem;
-    }
-
-    .section-title p {
-      color: var(--muted);
-    }
-
-    /* Grid Cards */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.75rem;
-      transition: border-color 0.2s;
-    }
-
-    .card:hover {
-      border-color: var(--gold);
-    }
-
-    .card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 0.6rem;
-      color: var(--gold);
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 1rem;
-    }
-
-    .card-link {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--whatsapp);
-    }
-
-    /* About / Trust */
-    .about-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 2.5rem;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 2rem;
-      align-items: center;
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
-    }
-
-    .stat {
-      background: var(--surface-light);
-      padding: 1.25rem;
-      border-radius: 10px;
-      text-align: center;
-    }
-
-    .stat strong {
-      display: block;
-      font-size: 1.6rem;
-      color: var(--gold);
-    }
-
-    .stat span {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    /* Contact Info */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .contact-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.5rem;
-    }
-
-    .contact-item h4 {
-      color: var(--gold);
-      margin-bottom: 0.4rem;
-      font-size: 0.95rem;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .contact-item p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--border);
-      background: #0b0b0d;
-      padding: 2.5rem 1.5rem;
-      margin-top: 3rem;
-    }
-
-    .footer-inner {
-      max-width: 1140px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1.25rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 1.25rem;
-      flex-wrap: wrap;
-    }
-
-    .footer-links button {
-      background: none;
-      border: none;
-      color: var(--muted);
-      cursor: pointer;
-      font-size: 0.9rem;
-      text-decoration: underline;
-    }
-
-    .footer-links button:hover {
-      color: var(--text);
-    }
-
-    /* Floating WhatsApp Button */
-    .floating-wa {
-      position: fixed;
-      bottom: 24px;
-      right: 24px;
-      background: var(--whatsapp);
-      color: #0b1f12;
-      padding: 12px 18px;
-      border-radius: 50px;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
-      z-index: 999;
-      transition: transform 0.2s, background 0.2s;
-    }
-
-    .floating-wa:hover {
-      background: var(--whatsapp-hover);
-      transform: translateY(-3px);
-    }
-
-    /* Modal for Privacy & Terms */
-    .modal-backdrop {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.78);
-      z-index: 1000;
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      max-width: 640px;
-      width: 100%;
-      max-height: 85vh;
-      overflow-y: auto;
-      padding: 2rem;
-      position: relative;
-    }
-
-    .modal h3 {
-      color: var(--gold);
-      margin-bottom: 1rem;
-    }
-
-    .modal p, .modal li {
-      color: var(--muted);
-      font-size: 0.93rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .modal ul {
-      padding-left: 1.25rem;
-      margin-bottom: 1rem;
-    }
-
-    .close-btn {
-      position: absolute;
-      top: 1rem;
-      right: 1rem;
-      background: var(--surface-light);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 0.35rem 0.7rem;
-      border-radius: 6px;
-      cursor: pointer;
-    }
-
-    @media (max-width: 680px) {
-      nav {
-        display: none;
-      }
-      .floating-wa span {
-        display: none;
-      }
-      .floating-wa {
-        padding: 14px;
-      }
-    }
-  </style>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PPZ7C2TQ"></script>
+</style>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQMX4C9N"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
 <!-- Google Ads Tracking -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18663830294"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18609626788"></script>
 
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -448,214 +436,121 @@ function gtag() {
 }
 
 gtag('js', new Date());
-gtag('config', 'AW-18663830294');
+gtag('config', 'AW-18609626788');
 </script>
+
 </head>
+
 <body>
 
-  <!-- Header -->
-  <header>
-    <div class="nav-container">
-      <a href="#" class="brand">EAGLE <span>STUDIO</span></a>
-      <nav>
-        <a href="#services">Services</a>
-        <a href="#about">About Us</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <a class="btn-wa-sm" href="https://wa.me/919279704494?text=I%20want%20to%20know%20more.." target="_blank" rel="noopener"
-      onclick="if (typeof gtag === 'function') {
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        EAGLE<span>.</span> TOYS
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#offer">OFFER</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+    </ul>
+
+    <a href="#contact" class="nav-btn">
+        BOOK NOW
+    </a>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="toys-tag">
+            ✦ PREMIUM TOYS ✦
+        </div>
+
+        <h1>EAGLE</h1>
+
+        <div class="toys-name">
+            TOYS
+        </div>
+
+        <div class="divider"></div>
+
+        <h2 id="offer">
+            12% <span>OFF</span>
+        </h2>
+
+        <p class="offer-text">
+            ON YOUR FIRST BOOKING
+        </p>
+
+        <a
+        href="https://wa.me/919279704494?text=I%20WANT%20ID%20HERE.."
+        class="whatsapp-btn"
+        target="_blank"
+        onclick="if (typeof gtag === 'function') {
         gtag('event', 'conversion', {
-            'send_to': 'AW-18665515729/ktLICNnhodgdENHVtMRF',
+            'send_to': 'AW-18609626788/zUUJCMbB8MMdEKS94alF',
             'value': 1.0,
             'currency': 'INR'
         });
-    }">
-        WhatsApp Us
-      </a>
-    </div>
-  </header>
+    }"
+        rel="noopener noreferrer">
 
-  <!-- Hero Section -->
-  <main>
-    <div class="hero">
-      <div class="badge">Creative Photography & Production</div>
-      <h1>Timeless Visuals Crafted by <span>EAGLE Studio</span></h1>
-      <p>
-        From weddings and editorial portraits to commercial brand shoots and cinematic films, we deliver crisp, high-resolution storytelling tailored to your vision. Transparent pricing, fast delivery, and direct booking via WhatsApp.
-      </p>
-      <div class="cta-group">
-        <a class="btn-whatsapp" href="https://wa.me/919279704494?text=I%20want%20to%20know%20more.." target="_blank" rel="noopener"
-          onclick="if (typeof gtag === 'function') {
-            gtag('event', 'conversion', {
-                'send_to': 'AW-18665515729/ktLICNnhodgdENHVtMRF',
-                'value': 1.0,
-                'currency': 'INR'
-            });
-        }">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M20.52 3.48A11.86 11.86 0 0012.05 0C5.49 0 .16 5.33.16 11.89c0 2.1.55 4.15 1.59 5.96L0 24l6.33-1.66a11.87 11.87 0 005.72 1.46h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.43-8.43zM12.06 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.99 1-3.66-.23-.38a9.86 9.86 0 01-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 012.89 7c0 5.45-4.44 9.9-9.89 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
-          </svg>
-          Chat on WhatsApp
+            <svg viewBox="0 0 24 24">
+                <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7a12 12 0 0 0 5.8 1.5h.1c6.6 0 12-5.4 12-12 0-3.2-1.3-6.1-3.7-8.3ZM12.1 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.7 9.7 0 0 1-1.5-5.2 9.9 9.9 0 1 1 9.9 9.8Zm5.4-7.4c-.3-.2-1.7-.9-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.4.2-.7.1-.3-.2-1.2-.5-2.3-1.5-.8-.7-1.3-1.6-1.5-1.9-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.6-1-2.1-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.1 1.1-1.1 2.5s1.1 2.8 1.3 3c.2.2 2.2 3.4 5.3 4.7.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.2-.3-.3-.6-.5Z"/>
+            </svg>
+
+            BOOK NOW
+
         </a>
-        <a class="btn-outline" href="#services">View Services</a>
-      </div>
+
+        <div class="bottom-text">
+            YOUR MOMENTS · OUR PASSION
+        </div>
+
     </div>
 
-    <!-- Services -->
-    <section id="services">
-      <div class="section-title">
-        <h2>Our Studio Services</h2>
-        <p>Clear deliverables and custom packages tailored to your project.</p>
-      </div>
-      <div class="grid">
-        <div class="card">
-          <h3>Wedding & Events</h3>
-          <p>Candid photography, traditional coverage, and cinematic highlight films captured with professional lighting and audio gear.</p>
-          <a class="card-link" href="https://wa.me/919279704494?text=I%20want%20to%20know%20more.." target="_blank" rel="noopener">Get Quote on WhatsApp →</a>
-        </div>
-        <div class="card">
-          <h3>Portrait & Fashion</h3>
-          <p>Controlled indoor studio lighting, creative backdrops, and natural retouching for portfolios, brands, and personal shoots.</p>
-          <a class="card-link" href="https://wa.me/919279704494?text=I%20want%20to%20know%20more.." target="_blank" rel="noopener">Get Quote on WhatsApp →</a>
-        </div>
-        <div class="card">
-          <h3>Product & Commercial</h3>
-          <p>High-resolution e-commerce photography, catalog images, and short promotional reels designed for online stores and ads.</p>
-          <a class="card-link" href="https://wa.me/919279704494?text=I%20want%20to%20know%20more.." target="_blank" rel="noopener">Get Quote on WhatsApp →</a>
-        </div>
-      </div>
-    </section>
+</section>
 
-    <!-- About -->
-    <section id="about">
-      <div class="about-box">
-        <div>
-          <h2 style="margin-bottom: 1rem;">About EAGLE Studio</h2>
-          <p style="color: var(--muted); margin-bottom: 1rem;">
-            EAGLE Studio is an independent creative studio dedicated to delivering authentic, high-quality visual content. Every booking includes a clear written scope, agreed turnaround timeline, and dedicated editing support.
-          </p>
-          <p style="color: var(--muted);">
-            We operate strictly by appointment to ensure every client receives focused attention and consistent studio quality.
-          </p>
-        </div>
-        <div class="stats">
-          <div class="stat">
-            <strong>100%</strong>
-            <span>Original Work</span>
-          </div>
-          <div class="stat">
-            <strong>4K / RAW</strong>
-            <span>High-Res Delivery</span>
-          </div>
-          <div class="stat">
-            <strong>Clear</strong>
-            <span>Upfront Quotes</span>
-          </div>
-          <div class="stat">
-            <strong>Fast</strong>
-            <span>WhatsApp Support</span>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- Contact Section (Essential for Google Ads Transparency) -->
-    <section id="contact">
-      <div class="section-title">
-        <h2>Contact & Studio Details</h2>
-        <p>Reach us directly during business hours or send a message on WhatsApp anytime.</p>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-item">
-          <h4>Studio Address</h4>
-          <p>Replace with your Street Address, Area, City, State, PIN Code, India</p>
-        </div>
-        <div class="contact-item">
-          <h4>Phone & WhatsApp</h4>
-          <p>+91 9279704494<br />(Direct call & WhatsApp)</p>
-        </div>
-        <div class="contact-item">
-          <h4>Email</h4>
-          <p>contact@EAGLE-studio.shop</p>
-        </div>
-        <div class="contact-item">
-          <h4>Business Hours</h4>
-          <p>Mon – Sat: 10:00 AM – 7:00 PM<br />Sunday: By Appointment</p>
-        </div>
-      </div>
-    </section>
-  </main>
+<!-- FOOTER -->
 
-  <!-- Footer with Mandatory Policy Links -->
-  <footer>
-    <div class="footer-inner">
-      <div>© 2026 EAGLE Studio. All rights reserved.</div>
-      <div class="footer-links">
-        <button type="button" onclick="openModal('privacy')">Privacy Policy</button>
-        <button type="button" onclick="openModal('terms')">Terms & Conditions</button>
-        <a href="#contact">Contact</a>
-      </div>
+<footer class="footer" id="contact">
+
+    <div class="footer-logo">
+        EAGLE<span>.</span> TOYS
     </div>
-  </footer>
 
-  <!-- Floating WhatsApp Button -->
-  <a class="floating-wa" href="https://wa.me/919279704494?text=I%20want%20to%20know%20more.." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
-  onclick="if (typeof gtag === 'function') {
-            gtag('event', 'conversion', {
-                'send_to': 'AW-18665515729/ktLICNnhodgdENHVtMRF',
-                'value': 1.0,
-                'currency': 'INR'
-            });
-        }"
-  >
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M20.52 3.48A11.86 11.86 0 0012.05 0C5.49 0 .16 5.33.16 11.89c0 2.1.55 4.15 1.59 5.96L0 24l6.33-1.66a11.87 11.87 0 005.72 1.46h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.43-8.43zM12.06 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.99 1-3.66-.23-.38a9.86 9.86 0 01-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 012.89 7c0 5.45-4.44 9.9-9.89 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
-    </svg>
-    <span>WhatsApp</span>
-  </a>
+    <p>
+        PREMIUM PHOTOGRAPHY & CREATIVE TOYS
+    </p>
 
-  <!-- Privacy Policy Modal -->
-  <div id="privacy" class="modal-backdrop" onclick="closeModalOnBackdrop(event, 'privacy')">
-    <div class="modal">
-      <button class="close-btn" type="button" onclick="closeModal('privacy')">Close</button>
-      <h3>Privacy Policy</h3>
-      <p><strong>Effective Date:</strong> December 2026</p>
-      <p>EAGLE Studio respects your privacy. This policy explains how we handle information when you visit our website or contact us via WhatsApp, phone, or email.</p>
-      <ul>
-        <li><strong>Information Collected:</strong> We only receive contact details you voluntarily share when messaging us on WhatsApp, calling, or emailing (such as your name, phone number, and project details).</li>
-        <li><strong>How We Use It:</strong> To respond to inquiries, provide quotes, schedule sessions, and deliver requested creative services.</li>
-        <li><strong>Data Sharing:</strong> We do not sell, rent, or trade your personal information to third parties.</li>
-        <li><strong>Contact:</strong> For privacy requests, email contact@EAGLE-studio.shop.</li>
-      </ul>
-    </div>
-  </div>
+    <p>
+        © 2026 EAGLE TOYS. ALL RIGHTS RESERVED.
+    </p>
 
-  <!-- Terms & Conditions Modal -->
-  <div id="terms" class="modal-backdrop" onclick="closeModalOnBackdrop(event, 'terms')">
-    <div class="modal">
-      <button class="close-btn" type="button" onclick="closeModal('terms')">Close</button>
-      <h3>Terms & Conditions</h3>
-      <p>By booking services with EAGLE Studio, you agree to the following general terms:</p>
-      <ul>
-        <li><strong>Bookings & Quotes:</strong> All project pricing, deliverables, and timelines are confirmed in writing before the shoot date.</li>
-        <li><strong>Rescheduling:</strong> Please notify us at least 48 hours in advance via WhatsApp or phone to reschedule a confirmed session.</li>
-        <li><strong>Deliverables:</strong> Final edited photos or videos are delivered within the mutually agreed timeframe after the shoot.</li>
-      </ul>
-    </div>
-  </div>
+</footer>
 
-  <script>
-    function openModal(id) {
-      document.getElementById(id).classList.add('open');
-    }
-    function closeModal(id) {
-      document.getElementById(id).classList.remove('open');
-    }
-    function closeModalOnBackdrop(event, id) {
-      if (event.target.id === id) {
-        closeModal(id);
-      }
-    }
-  </script>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a
+href="https://wa.me/919279704494?text=I%20WANT%20ID%20HERE.."
+class="float-whatsapp"
+target="_blank"
+onclick="return gtag_report_conversion(this.href)"
+rel="noopener noreferrer">
+
+    ☎ BOOK NOW
+
+</a>
+
 </body>
 </html>
